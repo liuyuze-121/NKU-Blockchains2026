@@ -1,0 +1,7 @@
+Alice BTC Testnet3 faucet result
+
+Address: mkaBxaSHtCL3K31udLJ2Yeb3TYm3ADs1rA
+Amount: 0.00181474 BTC
+Transaction ID: d4142ac59691ff8b15d881111a55cdc6622aec52bdbcf83170f32911667833b8
+
+Status: faucet request successful; confirmation and UTXO index to be checked before splitting.

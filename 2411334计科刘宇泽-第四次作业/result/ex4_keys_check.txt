@@ -1,0 +1,8 @@
+keys.py import check
+
+Alice BTC address: mkaBxaSHtCL3K31udLJ2Yeb3TYm3ADs1rA
+Bob BTC address: mfxGpcAV151LiScTcXMcgUJTQwDwyV6fkj
+Alice BCY address: n3FEgaVWYvYC1un5M3tC4B1ANHXsCX2xnR
+Bob BCY address: n3mr49JMFmfEQ3Zhw2PinmohDnSzTPkHxz
+
+Status: all four addresses generated successfully.

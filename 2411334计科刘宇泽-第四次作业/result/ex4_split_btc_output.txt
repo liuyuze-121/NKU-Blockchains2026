@@ -1,0 +1,17 @@
+BTC split transaction result
+
+HTTP status: 200 OK
+Transaction ID: 632944895ad176bf5b05e1d1a0d5278b85b02ce1e5f425f734b030ce84f2c100
+Input transaction: d4142ac59691ff8b15d881111a55cdc6622aec52bdbcf83170f32911667833b8
+Input output index: 0
+Input value: 181474 satoshi
+Output count: 10
+Value per output: 18000 satoshi
+Total output value: 180000 satoshi
+Fee: 1474 satoshi
+Size: 498 bytes
+Status at broadcast: unconfirmed
+Confirmed block height: 5303814
+Confirmation evidence: mempool screenshot shows 1 confirmation
+
+All ten outputs pay Alice BTC address mkaBxaSHtCL3K31udLJ2Yeb3TYm3ADs1rA.

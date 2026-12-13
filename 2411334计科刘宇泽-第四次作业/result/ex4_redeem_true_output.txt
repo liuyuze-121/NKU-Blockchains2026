@@ -1,0 +1,8 @@
+Local swap validation: broadcast_transactions=False, alice_redeems=True
+
+Alice swap tx (BTC) created successfully!
+Bob swap tx (BCY) created successfully!
+Alice redeem from swap tx (BCY) created successfully!
+Bob redeem from swap tx (BTC) created successfully!
+
+Status: successful exchange path passed local script verification; no transaction was broadcast.

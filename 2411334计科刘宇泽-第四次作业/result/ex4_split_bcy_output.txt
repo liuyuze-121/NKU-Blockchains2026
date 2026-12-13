@@ -1,0 +1,17 @@
+BCY split transaction result
+
+HTTP status: 201 Created
+Transaction ID: e5233dd705d0ba7e558e12dec924e970384d0ee91dfadf87f5521723141f19da
+Input transaction: 04ff1525afa27cb6d0578baea2e060ce448bd1e0b5b6a298f904aef7079833ff
+Input output index: 0
+Input value: 1000000 minimum units
+Output count: 10
+Value per output: 80000 minimum units
+Total output value: 800000 minimum units
+Fee: 200000 minimum units
+Size: 497 bytes
+Status at broadcast: unconfirmed
+Confirmed block height: 2630134
+Confirmations at later query: 12
+
+All ten outputs pay Bob BCY address CFPBM2G9ccjdhdrRsnQx4EwcMQokhBDV8M.

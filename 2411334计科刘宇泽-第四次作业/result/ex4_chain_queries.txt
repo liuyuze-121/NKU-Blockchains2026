@@ -1,0 +1,19 @@
+Chain height and faucet transaction queries
+
+BTC Testnet:
+Current height: 5303813
+Transaction ID: d4142ac59691ff8b15d881111a55cdc6622aec52bdbcf83170f32911667833b8
+Transaction block height: 5303805
+Confirmations at query time: 9
+UTXO index for Alice address: 0
+UTXO value: 181474 satoshi (0.00181474 BTC)
+
+BCY Testnet:
+Current height: 2630121
+Transaction ID: 04ff1525afa27cb6d0578baea2e060ce448bd1e0b5b6a298f904aef7079833ff
+Transaction block height: 2630112
+Confirmations at query time: 11
+UTXO index for Bob address: 0
+UTXO value: 1000000 minimum units (0.01 BCY)
+
+Note: live.blockcypher.com was unreachable and BlockCypher BTC Testnet3 data was stale at height 4997970, so BTC was verified with mempool.space/testnet.

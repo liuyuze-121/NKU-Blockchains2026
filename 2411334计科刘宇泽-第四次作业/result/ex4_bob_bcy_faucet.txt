@@ -1,0 +1,7 @@
+Bob BCY Testnet faucet result
+
+Address: CFPBM2G9ccjdhdrRsnQx4EwcMQokhBDV8M
+Amount: 1000000 minimum units (0.01 BCY)
+Transaction reference: 04ff1525afa27cb6d0578baea2e060ce448bd1e0b5b6a298f904aef7079833ff
+
+Status: faucet request successful; confirmation and UTXO index to be checked before splitting.
